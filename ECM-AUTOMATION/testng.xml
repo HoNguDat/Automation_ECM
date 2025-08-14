@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <parameter name="browserType" value="chrome"/>
+    <parameter name="baseUrl" value="https://localhost:7001/"/>
+    <test name="Department Tests">
+        <classes>
+            <class name="testcases.LoginTest">
+                <parameter name="pagePath" value="Identity/Account/Login"/>
+            </class>
+            <class name="testcases.RegisterTest">
+                <parameter name="pagePath" value="Identity/Account/Register"/>
+            </class>
+        </classes>
+    </test>
+</suite>
