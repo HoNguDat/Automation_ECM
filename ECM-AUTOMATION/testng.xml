@@ -4,11 +4,11 @@
     <parameter name="baseUrl" value="https://localhost:7001/"/>
     <test name="Department Tests">
         <classes>
-            <class name="testcases.LoginTest">
-                <parameter name="pagePath" value="Identity/Account/Login"/>
-            </class>
             <class name="testcases.RegisterTest">
                 <parameter name="pagePath" value="Identity/Account/Register"/>
+            </class>
+            <class name="testcases.LoginTest">
+                <parameter name="pagePath" value="Identity/Account/Login"/>
             </class>
         </classes>
     </test>
